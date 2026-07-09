@@ -996,7 +996,7 @@ check_box.addEventListener('change', function(){
 
 //login user
 let user_name="nscitm@123"
-let password="090626";
+let password="97943";
 let login_name=document.getElementById("user");
 function login_usar(){
     if(pass.value==password && login_name.value==user_name){
